@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "498067925435",
+    "project_id": "neuraforgeed",
+    "storage_bucket": "neuraforgeed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498067925435:android:261464e21e1664ac2e7c9e",
+        "android_client_info": {
+          "package_name": "com.example.neuraforgeed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQHQeNjA2Xo8kiyAu9c3pFbmiUTp2ov28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498067925435:android:6c611c811d8629212e7c9e",
+        "android_client_info": {
+          "package_name": "com.neuraforgeed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQHQeNjA2Xo8kiyAu9c3pFbmiUTp2ov28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
