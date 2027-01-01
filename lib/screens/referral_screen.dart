@@ -47,7 +47,7 @@ class _ReferralScreenState extends State<ReferralScreen> {
               Container(
                 padding: EdgeInsets.symmetric(horizontal: 20, vertical: 12),
                 decoration: BoxDecoration(
-                  color: Colors.white.withOpacity(0.9),
+                  color: Colors.white.withValues(alpha: 0.9),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Row(
@@ -79,7 +79,7 @@ class _ReferralScreenState extends State<ReferralScreen> {
               SizedBox(height: 30),
               LinearProgressIndicator(
                 value: 0.4, // Example: 2 out of 5 referrals completed
-                backgroundColor: Colors.white.withOpacity(0.3),
+                backgroundColor: Colors.white.withValues(alpha: 0.3),
                 color: Colors.white,
               ),
               SizedBox(height: 10),

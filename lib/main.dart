@@ -11,14 +11,16 @@ void main() async {
     await Firebase.initializeApp(
       options: DefaultFirebaseOptions.currentPlatform,
     );
-    print('✅ Firebase initialized successfully');
+    debugPrint('Firebase initialized successfully');
   } catch (e) {
-    print('❌ Firebase initialization failed: $e');
+    debugPrint('Firebase initialization failed: $e');
   }
   runApp(RajaguruLearn05());
 }
 
 class RajaguruLearn05 extends StatelessWidget {
+  const RajaguruLearn05({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -32,7 +34,7 @@ class RajaguruLearn05 extends StatelessWidget {
       home: StreamBuilder<User?>(
         stream: FirebaseAuth.instance.authStateChanges(),
         builder: (context, snapshot) {
-          print('🔄 Auth state: ${snapshot.connectionState}, hasData: ${snapshot.hasData}');
+          debugPrint('Auth state: ${snapshot.connectionState}, hasData: ${snapshot.hasData}');
           if (snapshot.connectionState == ConnectionState.waiting) {
             return const Center(child: CircularProgressIndicator());
           } else if (snapshot.hasData) {
