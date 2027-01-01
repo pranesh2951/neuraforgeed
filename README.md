@@ -1,16 +1,29 @@
-# neuraforgeed
+# NeuraForgeEd — Cross-Platform EdTech Application
 
-A new Flutter project.
+Flutter + Firebase educational application targeting Android, iOS, Web, Windows, macOS, and Linux, paired with an AI experimentation notebook (i/neuraforgeed_AI.ipynb).
+
+## Repository Structure
+- lib/ — Dart/Flutter application source
+- ndroid/, ios/, web/, windows/, macos/, linux/ — Platform targets
+- 	est/ — Flutter test suite
+- irebase.json — Firebase configuration
+- i/neuraforgeed_AI.ipynb — Merged from 
+euraforgeed_AI (commit history preserved)
+
+## Technology Stack
+Dart · Flutter · Firebase · C++/CMake/Swift (platform runners) · Jupyter Notebook
 
 ## Getting Started
+`ash
+flutter pub get
+flutter analyze
+flutter test
+flutter run
+`
 
-This project is a starting point for a Flutter application.
+## Status
+**PROTOTYPE** — Cross-platform scaffold & AI notebook. Note: companion private repo 
+euraforgeed_vf is isolated pending Google OAuth client-secret revocation.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## License
+All Rights Reserved. See [LICENSE](./LICENSE).
